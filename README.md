@@ -4,7 +4,9 @@
 
 Un agente AI convierte una solicitud en lenguaje natural en pods corriendo en Kubernetes, pasando por Backstage (IDP), GitHub (GitOps) y ArgoCD — sin escribir YAML manualmente.
 
-Antes de la sesión, completa la guía de [prerrequisitos](./PREREQUISITOS.md).
+Paul Escarcena y Gerson Isaac Escarcena Santana presentaron este taller el 18 de julio de 2026 en Kubernetes Community Days Lima. La sesión figura en la [agenda oficial de KCD Lima 2026](https://kcdlima.pe/).
+
+Para reproducir el taller en tu equipo, empieza por la [guía de prerrequisitos](./00-prerequisites/README.md).
 
 Todo corre 100% local en tu laptop. Usa **Ollama 0.19+** con backend **MLX** para inferencia ultra-rapida en Apple Silicon.
 
@@ -119,4 +121,6 @@ make help          # muestra todos los comandos
 
 ---
 
-*KCD Peru 2026 — Platform Engineering + AI*
+## Licencia
+
+El código y las guías de este laboratorio se distribuyen bajo la [licencia MIT](./LICENSE).
