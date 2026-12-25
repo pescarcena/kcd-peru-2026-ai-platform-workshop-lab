@@ -37,6 +37,12 @@ Thumbs.db
 .antigravity/
 .gemini/
 .codex/
+.agents/
+.agentskills/
+.skills/
+.windsurf/
+.aider*
+skills-lock.json
 
 # ── Ollama / modelos locales ─────────────────────
 *.gguf
